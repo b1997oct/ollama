@@ -1,0 +1,12 @@
+  {
+    "name": "ollama",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+      "test": "ollama create gearx:2b -f Modelfile"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+  }
